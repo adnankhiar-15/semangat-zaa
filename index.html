@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semangat Ujian Zaayaanggg ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    overflow:hidden;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    max-width:550px;
+    width:90%;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    animation:float 3s ease-in-out infinite;
+}
+
+h1{
+    color:#ff4f81;
+    margin-bottom:15px;
+}
+
+p{
+    color:#555;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+button{
+    background:#ff4f81;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#loveText{
+    margin-top:20px;
+    color:#ff2f6d;
+    font-weight:bold;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+@keyframes fly{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>💖 Semangat Ujian Ya Zaayaanggg 💖</h1>
+
+    <p>
+        Semangat ujiaannya ya sayanggg 🥰<br><br>
+        Jangan gugup, jangan panik, dan jangan lupa berdoa yaa ✨<br><br>
+        Aku yakin kamu sudah belajar dengan baik dan pasti bisa mengerjakan semuanya dengan lancar 🤍<br><br>
+        Apa pun hasilnya nanti, aku tetap bangga sama kamu karena sudah berjuang sebaik mungkin ❤️
+    </p>
+
+    <button onclick="showLove()">Klik Aku 💌</button>
+
+    <div id="loveText"></div>
+</div>
+
+<script>
+function showLove(){
+    document.getElementById("loveText").innerHTML =
+    "🥰 Aku percaya kamu pasti bisa! Semangat terus ya zaayaanggg ❤️✨";
+
+    for(let i=0;i<30;i++){
+        let heart=document.createElement("div");
+        heart.innerHTML="❤️";
+        heart.style.position="fixed";
+        heart.style.left=Math.random()*100+"vw";
+        heart.style.top="100vh";
+        heart.style.fontSize=(20+Math.random()*25)+"px";
+        heart.style.animation="fly 4s linear forwards";
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },4000);
+    }
+}
+</script>
+
+</body>
+</html>
